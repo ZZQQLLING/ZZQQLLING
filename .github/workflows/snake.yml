@@ -4,6 +4,8 @@
 # README 里那行 Snake 图片引用的就是 output 分支的 svg。
 # 注意：用户名不改，就用 ZZQQLLING。
 # 首次运行可在仓库 Actions 页手动点 Run workflow，不用等第二天。
+# 修复说明：之前失败是因为少了 actions/checkout 这一步，
+# 推 output 分支时 git 找不到仓库，报 exit code 128；同时加了 contents: write 权限。
 
 name: Generate Snake
 
@@ -12,16 +14,23 @@ on:
     - cron: "0 0 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Generate snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ZZQQLLING
           outputs: |
             dist/github-contribution-grid-snake.svg
+
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
