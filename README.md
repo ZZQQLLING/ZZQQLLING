@@ -18,7 +18,7 @@
 
 Undergraduate in Computer Science and Software Engineering at the University of Adelaide, graduating in July 2027.
 
-- 🔭 Working on: Study Agent Lab — local document retrieval, tool calling, and traceable answers (🚧 in progress)
+- 🔭 Working on: Hospital Ops BI / TraceOps — investigates whether a drop in outpatient visits reflects a real decline or missing warehouse data.
 - 🌱 Learning: LLM Systems, Python, TypeScript, ML / Distributed
 - 🎯 Looking for: Agent-focused internships (Australia or China)
 
@@ -28,7 +28,7 @@ Three projects I'm actively building, around Agents, decision support, and code-
 
 | Project                                                      | What it is                                                   | Tech                                                       |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ---------------------------------------------------------- |
-| 📚 [***\*Study Agent Lab\****](https://github.com/ZZQQLLING/study-agent-lab) | A local learning-materials Agent: retrieves and reads notes through multi-turn tool calls, generates answers with line-number citations; includes call traces, offline demos, automated tests, and basic evaluation. | JavaScript · Node.js · OpenAI Responses API · Tool Calling |
+| 🏥 [**Hospital Ops BI / TraceOps**](https://github.com/ZZQQLLING/hospital-ops-bi) | A hospital BI prototype that uses synthetic data to investigate reporting anomalies. A local model selects read-only tools to check source counts, warehouse counts, and batch logs. [Benchmark report](https://github.com/ZZQQLLING/hospital-ops-bi/blob/9469356/reports/traceops_agent_vs_rule_report.md) | Python · PostgreSQL · Docker · Ollama |
 | 🃏 ***\*Spire Advisor\**** 🚧                                  | A decision-support tool for **Slay the Spire 2**: combines deck, relics, and game phase to give explainable card-pick and deck-building suggestions; ongoing work on local game-state sync, decision logs, and rule regression tests. Code not yet public. | JavaScript · Node.js · C# / .NET · SSE                     |
 | 🎬 [***\*LyricMV\****](https://github.com/ZZQQLLING/LyricMV)  | A code-driven dynamic lyric MV project: choreographs animation and visuals with React, combines Python vocal separation and lyric forced alignment to generate word-level timelines and render video. | React · TypeScript · Remotion · Python                     |
 
